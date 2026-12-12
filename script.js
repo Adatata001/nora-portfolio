@@ -1,0 +1,428 @@
+﻿// Nora Okorodudu Portfolio
+// =========================
+
+const projects = [
+  {
+    id: 'velvet-wish',
+    name: 'Velvet',
+    category: 'web',
+    type: 'Web App / Membership Platform',
+    url: 'https://velvet-wish.lovable.app',
+    description: 'A private, members-only social platform with a refined, discreet experience. It features account onboarding, a curated member directory, subscription-based access, and gated private conversations — designed with a premium, invitation-style feel.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
+    ai: ['Lovable', 'AI-assisted UI/UX', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://velvet-wish.lovable.app'
+  },
+  {
+    id: 'uniben-health-hub',
+    name: 'UNIBEN MedRecords',
+    category: 'web',
+    type: 'Web App / Health Records',
+    url: 'https://uniben-health-hub.vercel.app',
+    description: 'A secure web platform that digitizes student medical records for the UNIBEN Health Centre. It replaces paper folders with role-based access for staff and students, enabling fast record lookup and organized, confidential health data management.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API', 'Vercel'],
+    ai: ['Cursor', 'ChatGPT', 'GitHub Copilot'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://uniben-health-hub.vercel.app'
+  },
+  {
+    id: 'early-alert-ai',
+    name: 'Early Alert AI',
+    category: 'web',
+    type: 'Web App / AI Tool',
+    url: 'https://early-alert-ai.vercel.app',
+    description: 'An AI-powered early alert system designed to surface important signals and insights proactively. It helps users identify issues early through a clean dashboard experience, turning data into timely, actionable awareness.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Vercel'],
+    ai: ['Claude', 'Cursor', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://early-alert-ai.vercel.app'
+  },
+  {
+    id: 'forever-yours-com',
+    name: 'Forever Starts Here',
+    category: 'web',
+    type: 'Web App / Experience',
+    url: 'https://forever-yours-com.lovable.app',
+    description: 'A beautifully crafted digital proposal experience. Users can write a heartfelt vow, choose a ring, generate a keepsake certificate, and send a private animated proposal link — creating a memorable, shareable moment.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://forever-yours-com.lovable.app'
+  },
+  {
+    id: 'voltryde',
+    name: 'Voltryde',
+    category: 'web',
+    type: 'Web App / Mobility',
+    url: 'https://voltryde.vercel.app',
+    description: 'A modern ride and mobility platform concept built for smooth booking and movement. It focuses on a clean user flow for connecting riders and transport services with a fast, responsive interface.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API', 'Vercel'],
+    ai: ['Cursor', 'ChatGPT', 'GitHub Copilot'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://voltryde.vercel.app'
+  },
+  {
+    id: 'disturbing-africa-radio',
+    name: 'Disturbing Africa Radio',
+    category: 'web',
+    type: 'Web App / Media',
+    url: 'https://disturbing-africa-radio.vercel.app',
+    description: 'An online radio and media platform showcasing African discourse and culture. Built to deliver a bold listening experience with a modern interface for streaming, discovery, and audience engagement.',
+    stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Cloudflare'],
+    ai: ['Claude', 'OpenCode', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://disturbing-africa-radio.vercel.app'
+  },
+  {
+    id: 'enekole-portfolio',
+    name: 'Enekole Portfolio',
+    category: 'landing',
+    type: 'Landing Page / Portfolio',
+    url: 'https://enekole-portfolio.vercel.app',
+    description: 'A professional personal portfolio website built to present an executive assistant\'s profile, experience, and skills with clarity and credibility. Clean layout, strong hierarchy, and a polished brand feel.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
+    ai: ['ChatGPT', 'Cursor'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://enekole-portfolio.vercel.app'
+  },
+  {
+    id: '0dd1out',
+    name: 'ODD1OUT',
+    category: 'landing',
+    type: 'Landing Page / Brand',
+    url: 'https://0dd1out.netlify.app',
+    description: 'A bold, minimalist brand landing page for a streetwear identity. The site uses striking visuals and a simple entry flow to create a memorable first impression and brand presence.',
+    stack: ['HTML', 'CSS', 'JavaScript', 'Netlify'],
+    ai: ['ChatGPT', 'GitHub Copilot'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://0dd1out.netlify.app'
+  },
+  {
+    id: 'nora-studioai',
+    name: 'Nora AI Studio',
+    category: 'web',
+    type: 'Web App / AI Creative Tool',
+    url: 'https://nora-studioai.lovable.app',
+    description: 'A script-to-animation studio that helps creators turn scripts into storyboards and animated scenes. It supports multiple animation styles, project management, and an AI-assisted creative workflow.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Supabase'],
+    ai: ['Lovable', 'Claude', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://nora-studioai.lovable.app'
+  },
+  {
+    id: 'tech-trybe',
+    name: 'Tech Mafia (Community)',
+    category: 'web',
+    type: 'Web App / Community',
+    url: 'https://tech-trybe.lovable.app',
+    description: 'An accountability community platform for tech enthusiasts. Users can track progress, build streaks, earn badges, and stay consistent with their learning and building goals in a motivating environment.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://tech-trybe.lovable.app'
+  },
+  {
+    id: 'padi-bot',
+    name: 'PadiBot',
+    category: 'web',
+    type: 'Web App / EdTech AI',
+    url: 'https://padi-bot.lovable.app',
+    description: 'An AI study companion built for Nigerian students. PadiBot helps with explanations, note summarization, quizzes, flashcards, and exam prep (including JAMB/UTME) through a friendly, accessible interface.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Supabase'],
+    ai: ['Lovable', 'Claude', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://padi-bot.lovable.app'
+  },
+  {
+    id: 'wish-naija',
+    name: 'WishNaija',
+    category: 'web',
+    type: 'Web App / Social Good',
+    url: 'https://wish-naija.lovable.app',
+    description: 'A community platform where people can share wishes and receive support. It connects kind hearts with real needs through a simple, safe flow for posting wishes, offering help, and celebrating fulfilled stories.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://wish-naija.lovable.app'
+  },
+  {
+    id: 'gucci-models',
+    name: 'Gucci — Faces of the Season',
+    category: 'landing',
+    type: 'Landing Page / Fashion',
+    url: 'https://gucci-models.lovable.app',
+    description: 'A luxury fashion showcase presenting featured models for a seasonal campaign. The site delivers an editorial, high-end visual experience with model profiles, gallery views, and elegant brand storytelling.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://gucci-models.lovable.app'
+  },
+  {
+    id: 'cloud-trade',
+    name: 'CloudTrade',
+    category: 'web',
+    type: 'Web App / Fintech',
+    url: 'https://cloud-trade.lovable.app',
+    description: 'A forex and crypto trading platform interface featuring market overviews, trading highlights, and account onboarding. Designed to communicate trust, speed, and clarity for modern online trading.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://cloud-trade.lovable.app'
+  },
+  {
+    id: 'jennema',
+    name: 'Jennema Nigeria Limited',
+    category: 'landing',
+    type: 'Landing Page / Corporate',
+    url: 'https://jennema.lovable.app',
+    description: 'A corporate website for a premium protocol services company. It clearly presents services, values, and contact channels with a trustworthy, professional layout tailored for high-profile clients and organizations.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://jennema.lovable.app'
+  },
+  {
+    id: 'la-jungla',
+    name: 'La Jungla Pet Shop',
+    category: 'landing',
+    type: 'Landing Page / Business',
+    url: 'https://la-jungla.lovable.app',
+    description: 'A vibrant business website for an exotic pet shop in Miami. It showcases available animals, store highlights, reviews, and contact details to drive in-store visits and customer inquiries.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://la-jungla.lovable.app'
+  },
+  {
+    id: 'fast-track-shipments',
+    name: 'Fast Track Shipments',
+    category: 'web',
+    type: 'Web App / Logistics',
+    url: 'https://fast-track-shipments.lovable.app',
+    description: 'A package tracking and logistics web app that provides shipment visibility and a clear tracking flow. Built to make delivery status easy to follow with a clean, trust-focused interface.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://fast-track-shipments.lovable.app'
+  },
+  {
+    id: 'techmafia',
+    name: 'Tech Mafias (Agency)',
+    category: 'landing',
+    type: 'Landing Page / Agency',
+    url: 'https://techmafia.lovable.app',
+    description: 'A digital agency website offering web, mobile, and product development services. It highlights services, portfolio, and a strong call-to-action to convert visitors into leads.',
+    stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://techmafia.lovable.app'
+  }
+];
+
+// ---------- DOM ----------
+const grid = document.getElementById('projectsGrid');
+const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
+const modal = document.getElementById('projectModal');
+const modalBackdrop = document.getElementById('modalBackdrop');
+const modalClose = document.getElementById('modalClose');
+const modalTitle = document.getElementById('modalTitle');
+const modalDesc = document.getElementById('modalDesc');
+const modalCategory = document.getElementById('modalCategory');
+const modalStack = document.getElementById('modalStack');
+const modalAi = document.getElementById('modalAi');
+const modalVisit = document.getElementById('modalVisit');
+const modalExternal = document.getElementById('modalExternal');
+const modalUrl = document.getElementById('modalUrl');
+const modalIframe = document.getElementById('modalIframe');
+const modalScreenshot = document.getElementById('modalScreenshot');
+const iframeLoader = document.getElementById('iframeLoader');
+const previewLabel = document.getElementById('previewLabel');
+const prevSlideBtn = document.getElementById('prevSlide');
+const nextSlideBtn = document.getElementById('nextSlide');
+const pdots = Array.from(document.querySelectorAll('.pdot'));
+const slides = [document.getElementById('slideLive'), document.getElementById('slideShot')];
+
+let currentFilter = 'all';
+let currentSlide = 0;
+let currentProjectIndex = 0;
+let lastFocus = null;
+
+// ---------- RENDER PROJECTS ----------
+function renderProjects(filter = 'all') {
+  const list = filter === 'all' ? projects : projects.filter(p => p.category === filter);
+  grid.innerHTML = list.map((p) => {
+    const realIndex = projects.indexOf(p);
+    return `
+    <article class="project-card" data-index="${realIndex}" tabindex="0" role="button" aria-label="Open ${escapeHtml(p.name)} details">
+      <div class="project-thumb">
+        <img src="${p.screenshot}" alt="Screenshot of ${escapeHtml(p.name)}" loading="lazy" onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(135deg,#2a2438,#17151c)';">
+        <div class="thumb-overlay">
+          <span class="thumb-badge">${escapeHtml(p.type.split('/')[0].trim())}</span>
+          <span class="thumb-view" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+      </div>
+      <div class="project-body">
+        <p class="project-type">${escapeHtml(p.type)}</p>
+        <h3 class="project-name">${escapeHtml(p.name)}</h3>
+        <p class="project-desc">${escapeHtml(p.description)}</p>
+        <div class="project-stack">
+          ${p.stack.slice(0,4).map(s => `<span>${escapeHtml(s)}</span>`).join('')}
+          ${p.stack.length > 4 ? `<span>+${p.stack.length - 4}</span>` : ''}
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+
+  grid.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('click', () => openProject(Number(card.dataset.index)));
+    card.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openProject(Number(card.dataset.index)); }
+    });
+  });
+}
+
+function escapeHtml(str) {
+  return String(str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#039;');
+}
+
+// ---------- FILTER ----------
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    renderProjects(currentFilter);
+  });
+});
+
+// ---------- MODAL / PREVIEW ----------
+function openProject(index) {
+  currentProjectIndex = index;
+  const p = projects[index];
+  lastFocus = document.activeElement;
+
+  modalTitle.textContent = p.name;
+  modalDesc.textContent = p.description;
+  modalCategory.textContent = p.type;
+  modalUrl.textContent = p.url.replace(/^https?:\/\//, '');
+  modalVisit.href = p.url;
+  modalExternal.href = p.url;
+
+  modalStack.innerHTML = p.stack.map(s => `<span class="tag">${escapeHtml(s)}</span>`).join('');
+  modalAi.innerHTML = p.ai.map(s => `<span class="tag tag-ai">${escapeHtml(s)}</span>`).join('');
+
+  // screenshot
+  modalScreenshot.src = p.screenshot;
+  modalScreenshot.alt = `Screenshot preview of ${p.name}`;
+
+  // iframe (live preview) - t.me blocks embeds, handle gracefully
+  iframeLoader.classList.remove('hidden');
+  if (p.url.includes('t.me/')) {
+    modalIframe.src = 'about:blank';
+    iframeLoader.innerHTML = '<div class="spinner" style="display:none"></div><p class="mono">Telegram preview opens in a new tab.</p><p style="margin-top:8px"><a class="btn btn-ghost btn-small" href="'+p.url+'" target="_blank" rel="noopener noreferrer">Open bot on Telegram</a></p>';
+  } else {
+    iframeLoader.innerHTML = '<div class="spinner"></div><p class="mono">loading live preview...</p>';
+    modalIframe.src = p.url;
+  }
+
+  setSlide(0);
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  modalClose.focus();
+}
+
+function closeModal() {
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  // stop iframe from running
+  modalIframe.src = 'about:blank';
+  if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+}
+
+modalIframe.addEventListener('load', () => {
+  // hide loader when iframe loads (or errors to about:blank)
+  if (modalIframe.src && modalIframe.src !== 'about:blank') {
+    iframeLoader.classList.add('hidden');
+  }
+});
+
+function setSlide(n) {
+  currentSlide = n;
+  slides.forEach((s, i) => s.classList.toggle('active', i === n));
+  pdots.forEach((d, i) => d.classList.toggle('active', i === n));
+  previewLabel.textContent = n === 0 ? 'live preview' : 'screenshot preview';
+}
+
+prevSlideBtn.addEventListener('click', () => setSlide(currentSlide === 0 ? 1 : 0));
+nextSlideBtn.addEventListener('click', () => setSlide(currentSlide === 0 ? 1 : 0));
+pdots.forEach((d, i) => d.addEventListener('click', () => setSlide(i)));
+
+modalClose.addEventListener('click', closeModal);
+modalBackdrop.addEventListener('click', closeModal);
+document.addEventListener('keydown', (e) => {
+  if (!modal.classList.contains('open')) return;
+  if (e.key === 'Escape') closeModal();
+  if (e.key === 'ArrowLeft') setSlide(0);
+  if (e.key === 'ArrowRight') setSlide(1);
+});
+
+// ---------- NAV ----------
+const header = document.getElementById('site-header');
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+
+function onScroll() {
+  header.classList.toggle('scrolled', window.scrollY > 10);
+}
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
+navToggle.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', String(open));
+});
+
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', 'false');
+  });
+});
+
+// close mobile menu on outside click
+document.addEventListener('click', (e) => {
+  if (!navLinks.classList.contains('open')) return;
+  if (header.contains(e.target)) return;
+  navLinks.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+});
+
+// ---------- FOOTER YEAR ----------
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ---------- INIT ----------
+renderProjects();
+
+
+// ---------- GRAFFITI BACKGROUND ----------
+function renderGraffiti() {
+  const el = document.getElementById('codeGraffiti');
+  if (!el) return;
+  const snippets = [
+    '<div>', '</>', '{ }', 'const', '=>', 'async', 'await', 'npm i', 'git push',
+    'console.log()', 'return;', 'import', 'export', 'AI.prompt()', 'useState()',
+    'fn()', '&&', '||', '===', '!==', '[]', '()', '/**/', '#!/bin', 'px', 'rem',
+    'fetch()', 'JSON', 'map()', 'true', 'false', 'null', '0xFF', '::', '/* */',
+    '<AI/>', 'build()', 'deploy', 'sudo', '0101', 'while()', 'class', 'def()'
+  ];
+  const colors = [
+    'rgba(167,139,250,VAR)', 'rgba(139,92,246,VAR)', 'rgba(110,231,183,VAR)',
+    'rgba(196,181,253,VAR)', 'rgba(94,234,212,VAR)'
+  ];
+  const count = 60;
+  let html = '';
+  for (let i = 0; i < count; i++) {
+    const text = snippets[Math.floor(Math.random() * snippets.length)];
+    const x = (Math.random() * 100).toFixed(2);
+    const y = (Math.random() * 100).toFixed(2);
+    const rot = (Math.random() * 70 - 35).toFixed(1);
+    const size = (0.62 + Math.random() * 0.9).toFixed(2);
+    const alpha = (0.06 + Math.random() * 0.14).toFixed(2);
+    const color = colors[Math.floor(Math.random() * colors.length)].replace('VAR', alpha);
+    html += '<span class="graffiti" style="left:' + x + '%;top:' + y + '%;transform:rotate(' + rot + 'deg);font-size:' + size + 'rem;color:' + color + '">' + escapeHtml(text) + '</span>';
+  }
+  el.innerHTML = html;
+}
+renderGraffiti();
