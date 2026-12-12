@@ -10,7 +10,7 @@ const projects = [
     url: 'https://velvet-wish.lovable.app',
     description: 'A private, members-only social platform with a refined, discreet experience. It features account onboarding, a curated member directory, subscription-based access, and gated private conversations — designed with a premium, invitation-style feel.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
-    ai: ['Lovable', 'AI-assisted UI/UX', 'ChatGPT'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://velvet-wish.lovable.app'
   },
   {
@@ -21,7 +21,7 @@ const projects = [
     url: 'https://uniben-health-hub.vercel.app',
     description: 'A secure web platform that digitizes student medical records for the UNIBEN Health Centre. It replaces paper folders with role-based access for staff and students, enabling fast record lookup and organized, confidential health data management.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API', 'Vercel'],
-    ai: ['Cursor', 'ChatGPT', 'GitHub Copilot'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://uniben-health-hub.vercel.app'
   },
   {
@@ -32,8 +32,8 @@ const projects = [
     url: 'https://early-alert-ai.vercel.app',
     description: 'An AI-powered early alert system designed to surface important signals and insights proactively. It helps users identify issues early through a clean dashboard experience, turning data into timely, actionable awareness.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Vercel'],
-    ai: ['Claude', 'Cursor', 'ChatGPT'],
-    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://early-alert-ai.vercel.app'
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fearly-alert-ai.vercel.app?w=1280'
   },
   {
     id: 'forever-yours-com',
@@ -44,7 +44,7 @@ const projects = [
     description: 'A beautifully crafted digital proposal experience. Users can write a heartfelt vow, choose a ring, generate a keepsake certificate, and send a private animated proposal link — creating a memorable, shareable moment.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
     ai: ['Lovable', 'ChatGPT'],
-    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://forever-yours-com.lovable.app'
+    screenshot: 'https://forever-yours-com.lovable.app/assets/hero-main-QhQGGRh9.jpg'
   },
   {
     id: 'voltryde',
@@ -54,7 +54,7 @@ const projects = [
     url: 'https://voltryde.vercel.app',
     description: 'A modern ride and mobility platform concept built for smooth booking and movement. It focuses on a clean user flow for connecting riders and transport services with a fast, responsive interface.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API', 'Vercel'],
-    ai: ['Cursor', 'ChatGPT', 'GitHub Copilot'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://voltryde.vercel.app'
   },
   {
@@ -65,7 +65,7 @@ const projects = [
     url: 'https://disturbing-africa-radio.vercel.app',
     description: 'An online radio and media platform showcasing African discourse and culture. Built to deliver a bold listening experience with a modern interface for streaming, discovery, and audience engagement.',
     stack: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Cloudflare'],
-    ai: ['Claude', 'OpenCode', 'ChatGPT'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://disturbing-africa-radio.vercel.app'
   },
   {
@@ -73,11 +73,11 @@ const projects = [
     name: 'Enekole Portfolio',
     category: 'landing',
     type: 'Landing Page / Portfolio',
-    url: 'https://enekole-portfolio.vercel.app',
+    url: 'https://enekole-portfolio.netlify.app',
     description: 'A professional personal portfolio website built to present an executive assistant\'s profile, experience, and skills with clarity and credibility. Clean layout, strong hierarchy, and a polished brand feel.',
-    stack: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
-    ai: ['ChatGPT', 'Cursor'],
-    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://enekole-portfolio.vercel.app'
+    stack: ['HTML', 'CSS', 'JavaScript', 'Netlify'],
+    ai: ['OpenCode', 'ChatGPT'],
+    screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://enekole-portfolio.netlify.app'
   },
   {
     id: '0dd1out',
@@ -87,7 +87,7 @@ const projects = [
     url: 'https://0dd1out.netlify.app',
     description: 'A bold, minimalist brand landing page for a streetwear identity. The site uses striking visuals and a simple entry flow to create a memorable first impression and brand presence.',
     stack: ['HTML', 'CSS', 'JavaScript', 'Netlify'],
-    ai: ['ChatGPT', 'GitHub Copilot'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://0dd1out.netlify.app'
   },
   {
@@ -98,7 +98,7 @@ const projects = [
     url: 'https://nora-studioai.lovable.app',
     description: 'A script-to-animation studio that helps creators turn scripts into storyboards and animated scenes. It supports multiple animation styles, project management, and an AI-assisted creative workflow.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Supabase'],
-    ai: ['Lovable', 'Claude', 'ChatGPT'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://nora-studioai.lovable.app'
   },
   {
@@ -120,7 +120,7 @@ const projects = [
     url: 'https://padi-bot.lovable.app',
     description: 'An AI study companion built for Nigerian students. PadiBot helps with explanations, note summarization, quizzes, flashcards, and exam prep (including JAMB/UTME) through a friendly, accessible interface.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'AI Integration', 'Supabase'],
-    ai: ['Lovable', 'Claude', 'ChatGPT'],
+    ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://padi-bot.lovable.app'
   },
   {
@@ -188,6 +188,17 @@ const projects = [
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'REST API'],
     ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://fast-track-shipments.lovable.app'
+  },
+  {
+    id: 'eneh-bot',
+    name: 'Eneh Bot',
+    category: 'chatbot',
+    type: 'Chatbot / Telegram Bot',
+    url: 'https://t.me/Eneh_bot',
+    description: 'A Telegram chatbot built to automate conversations and assist users directly inside Telegram. It handles quick user interactions and provides helpful automated responses in a simple, accessible chat experience.',
+    stack: ['Telegram Bot API', 'Python', 'Automation', 'Chatbot'],
+    ai: ['Lovable', 'ChatGPT'],
+    screenshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Ft.me%2Fs%2FEneh_bot?w=1200'
   },
   {
     id: 'techmafia',
@@ -307,12 +318,22 @@ function openProject(index) {
 
   // iframe (live preview) - t.me blocks embeds, handle gracefully
   iframeLoader.classList.remove('hidden');
+  clearTimeout(window.__previewTimer);
   if (p.url.includes('t.me/')) {
     modalIframe.src = 'about:blank';
-    iframeLoader.innerHTML = '<div class="spinner" style="display:none"></div><p class="mono">Telegram preview opens in a new tab.</p><p style="margin-top:8px"><a class="btn btn-ghost btn-small" href="'+p.url+'" target="_blank" rel="noopener noreferrer">Open bot on Telegram</a></p>';
+    iframeLoader.innerHTML = '<div style="text-align:center;padding:24px"><div style="width:72px;height:72px;border-radius:22px;background:rgba(124,58,237,.18);border:1px solid rgba(167,139,250,.35);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:28px;">&#9992;</div><p class="mono" style="margin-bottom:6px;color:var(--ink);font-size:.9rem">Telegram Bot</p><p class="mono" style="margin-bottom:16px;">Preview opens in Telegram.</p><a class="btn btn-primary btn-small" href="'+p.url+'" target="_blank" rel="noopener noreferrer">Open @Eneh_bot</a></div>';
   } else {
     iframeLoader.innerHTML = '<div class="spinner"></div><p class="mono">loading live preview...</p>';
     modalIframe.src = p.url;
+    // fallback: some sites block embedding or are slow/unreachable
+    window.__previewTimer = setTimeout(() => {
+      if (!iframeLoader.classList.contains('hidden')) {
+        iframeLoader.innerHTML = '<p class="mono" style="text-align:center;max-width:320px;line-height:1.8">Live embed unavailable.<br><span style="color:var(--ink-dim)">Switching to screenshot preview.</span></p><p style="margin-top:12px"><a class="btn btn-ghost btn-small" href="'+p.url+'" target="_blank" rel="noopener noreferrer">Open live site</a></p>';
+        // auto-show screenshot slide as fallback
+        setSlide(1);
+        setTimeout(() => { iframeLoader.classList.add('hidden'); }, 1200);
+      }
+    }, 4500);
   }
 
   setSlide(0);
@@ -326,6 +347,7 @@ function closeModal() {
   modal.classList.remove('open');
   modal.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
+  clearTimeout(window.__previewTimer);
   // stop iframe from running
   modalIframe.src = 'about:blank';
   if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
@@ -334,6 +356,7 @@ function closeModal() {
 modalIframe.addEventListener('load', () => {
   // hide loader when iframe loads (or errors to about:blank)
   if (modalIframe.src && modalIframe.src !== 'about:blank') {
+    clearTimeout(window.__previewTimer);
     iframeLoader.classList.add('hidden');
   }
 });
