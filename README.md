@@ -12,7 +12,7 @@ npx serve .
 ## Customize
 - **Photo:** add your professional picture as `assets/profilee.jpeg` (the hero shows a placeholder until you do).
 - **Projects:** edit the `projects` array in `script.js` (name, description, stack, AI tools, URL).
-- **Mobile apps:** edit the `mobileApps` array in `script.js` (Flutter/Dart apps with screenshots, description, and store links). Apps appear in both the Mobile Apps section and the Projects grid.
+- **Mobile apps:** edit the `mobileApps` array in `script.js` (Flutter/Dart apps with screenshots, description, and store links). Apps appear in the Projects grid under the Mobile App filter.
 - **Content:** edit sections directly in `index.html`.
 
 ## Notes

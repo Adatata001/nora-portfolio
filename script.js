@@ -1,4 +1,4 @@
-﻿// Nora Okorodudu Portfolio
+// Nora Okorodudu Portfolio
 // =========================
 
 const projects = [
@@ -8,7 +8,7 @@ const projects = [
     category: 'web',
     type: 'Web App / Membership Platform',
     url: 'https://velvet-wish.lovable.app',
-    description: 'A private, members-only social platform with a refined, discreet experience. It features account onboarding, a curated member directory, subscription-based access, and gated private conversations — designed with a premium, invitation-style feel.',
+    description: 'A private, members-only social platform with a refined, discreet experience. It features account onboarding, a curated member directory, subscription-based access, and gated private conversations � designed with a premium, invitation-style feel.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
     ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://image.thum.io/get/width/1200/crop/900/noanimate/https://velvet-wish.lovable.app'
@@ -41,7 +41,7 @@ const projects = [
     category: 'web',
     type: 'Web App / Experience',
     url: 'https://forever-yours-com.lovable.app',
-    description: 'A beautifully crafted digital proposal experience. Users can write a heartfelt vow, choose a ring, generate a keepsake certificate, and send a private animated proposal link — creating a memorable, shareable moment.',
+    description: 'A beautifully crafted digital proposal experience. Users can write a heartfelt vow, choose a ring, generate a keepsake certificate, and send a private animated proposal link � creating a memorable, shareable moment.',
     stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
     ai: ['Lovable', 'ChatGPT'],
     screenshot: 'https://forever-yours-com.lovable.app/assets/hero-main-QhQGGRh9.jpg'
@@ -85,7 +85,7 @@ const projects = [
     category: 'landing',
     type: 'Landing Page / Brand',
     url: 'https://0dd1out.netlify.app',
-    description: 'A bold, minimalist brand site for a streetwear identity, including a product showcase and a working pre-order flow. Customers browse pieces, review pricing, and submit pre-orders through a simple form — wrapped in striking visuals and a memorable brand feel.',
+    description: 'A bold, minimalist brand site for a streetwear identity, including a product showcase and a working pre-order flow. Customers browse pieces, review pricing, and submit pre-orders through a simple form � wrapped in striking visuals and a memorable brand feel.',
     stack: ['HTML', 'CSS', 'JavaScript', 'Netlify'],
     ai: ['Lovable', 'ChatGPT'],
     screenshot: 'assets/apps/brand-website/1.jpg'
@@ -136,7 +136,7 @@ const projects = [
   },
   {
     id: 'gucci-models',
-    name: 'Gucci — Faces of the Season',
+    name: 'Gucci � Faces of the Season',
     category: 'landing',
     type: 'Landing Page / Fashion',
     url: 'https://gucci-models.lovable.app',
@@ -223,8 +223,8 @@ const mobileApps = [
     name: 'Tech Mafia',
     tagline: 'Mobile App / Community',
     platform: 'Flutter',
-    description: 'An accountability app for tech learners and builders. Members sign in, submit a daily log of what they accomplished, earn points, and keep a streak — staying consistent through a leaderboard, roadmap, and community chat.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    description: 'An accountability app for tech learners and builders. Members sign in, submit a daily log of what they accomplished, earn points, and keep a streak � staying consistent through a leaderboard, roadmap, and community chat.',
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/accountability/2.png',
     screenshots: [
       'assets/apps/accountability/2.png',
@@ -238,7 +238,7 @@ const mobileApps = [
     tagline: 'Mobile App / Education',
     platform: 'Flutter',
     description: 'A lecture attendance app for students and admins. Students sign in with their matric number and register their department, faculty, and level, while admins track weekly course attendance from a clean dashboard.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/attendance/3.jpg',
     screenshots: [
       'assets/apps/attendance/3.jpg',
@@ -251,8 +251,8 @@ const mobileApps = [
     name: 'Brain Rush',
     tagline: 'Mobile Game / Brain Training',
     platform: 'Flutter',
-    description: 'A fast-paced brain-training game that challenges how quickly you think. Players pick a category — from Medicine and Engineering to Fashion and Music — and race through quick-fire rounds in a playful, high-energy interface.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    description: 'A fast-paced brain-training game that challenges how quickly you think. Players pick a category � from Medicine and Engineering to Fashion and Music � and race through quick-fire rounds in a playful, high-energy interface.',
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/brain-rush/2.jpg',
     screenshots: [
       'assets/apps/brain-rush/2.jpg',
@@ -266,7 +266,7 @@ const mobileApps = [
     tagline: 'Mobile App / Social',
     platform: 'Flutter',
     description: 'A real-time messaging app with account creation, profile images, secure sign-in, and private conversations. Built for fast, friendly messaging through a clean, mobile-first interface.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/chat-app/1.jpg',
     screenshots: [
       'assets/apps/chat-app/1.jpg',
@@ -279,9 +279,8 @@ const mobileApps = [
     name: 'Shop App',
     tagline: 'Mobile App / E-Commerce',
     platform: 'Flutter',
-    fit: 'contain',
     description: 'A mobile shopping experience with category browsing, a top-selling section, product discovery, and a smooth path to checkout. Designed to make online shopping feel effortless.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/ecommerce-app/1.jpg',
     screenshots: [
       'assets/apps/ecommerce-app/1.jpg'
@@ -293,7 +292,7 @@ const mobileApps = [
     tagline: 'Mobile App / Finance',
     platform: 'Flutter',
     description: 'A personal finance app for logging income and expenses, tracking your balance, and understanding spending over time. Add entries with a title, amount, and date through a simple, friendly interface.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/expense-tracker/2.jpg',
     screenshots: [
       'assets/apps/expense-tracker/2.jpg',
@@ -307,7 +306,7 @@ const mobileApps = [
     tagline: 'Mobile App / Lifestyle',
     platform: 'Flutter',
     description: 'A recipe discovery app with meals, filters, and favourites. Users can search by dietary needs like gluten-free, vegan, vegetarian, and lactose-free, then follow clear ingredients and step-by-step cooking instructions.',
-    stack: ['Flutter', 'Dart', 'Codex'],
+    stack: ['Flutter', 'Dart'],
     cover: 'assets/apps/meals-app/1.jpg',
     screenshots: [
       'assets/apps/meals-app/1.jpg',
@@ -317,11 +316,11 @@ const mobileApps = [
   }
 ];
 
-const MOBILE_STACK = ['Flutter', 'Dart', 'Codex'];
+const MOBILE_STACK = ['Flutter', 'Dart'];
 
 mobileApps.forEach((app) => {
   const stack = (app.stack && app.stack.length) ? app.stack : MOBILE_STACK;
-  const ai = (app.ai && app.ai.length) ? app.ai : ['Codex'];
+  const ai = (app.ai && app.ai.length) ? app.ai : ['ChatGPT'];
   const shots = app.screenshots || [];
   const link = app.playStore || app.appStore || app.url || '';
   projects.push({
@@ -342,7 +341,6 @@ mobileApps.forEach((app) => {
 
 // ---------- DOM ----------
 const grid = document.getElementById('projectsGrid');
-const appsGrid = document.getElementById('appsGrid');
 const filterBtns = Array.from(document.querySelectorAll('.filter-btn'));
 const modal = document.getElementById('projectModal');
 const modalPanel = document.querySelector('.modal-panel');
@@ -423,16 +421,6 @@ function escapeHtml(str) {
     .replace(/'/g, '&#039;');
 }
 
-function initials(name) {
-  return String(name || '')
-    .split(/\s+/)
-    .filter(Boolean)
-    .map(w => w[0])
-    .join('')
-    .slice(0, 2)
-    .toUpperCase();
-}
-
 function renderShotStrip(p) {
   const shots = (p.mobile && p.screenshots && p.screenshots.length) ? p.screenshots : [];
   const unique = shots.filter((s, i, arr) => arr.indexOf(s) === i);
@@ -458,62 +446,6 @@ function renderShotStrip(p) {
     });
 
     shotStrip.appendChild(btn);
-  });
-}
-
-// ---------- RENDER MOBILE APPS ----------
-function renderMobileApps() {
-  if (!appsGrid) return;
-
-  if (!mobileApps.length) {
-    appsGrid.innerHTML = '<div class="apps-empty card"><span class="apps-empty-icon">&#9670;</span><p class="mono">No mobile apps added yet. Add them to the <span class="accent">mobileApps</span> array in script.js.</p></div>';
-    return;
-  }
-
-  appsGrid.innerHTML = mobileApps.map((app) => {
-    const idx = projects.findIndex(p => p.id === (app.id || ''));
-    const stack = (app.stack && app.stack.length) ? app.stack : MOBILE_STACK;
-    const shots = app.screenshots || [];
-    const cover = app.cover || shots[0] || '';
-    const links = [
-      app.playStore ? `<a class="app-link" href="${escapeHtml(app.playStore)}" target="_blank" rel="noopener noreferrer">Google Play</a>` : '',
-      app.appStore ? `<a class="app-link" href="${escapeHtml(app.appStore)}" target="_blank" rel="noopener noreferrer">App Store</a>` : '',
-      app.github ? `<a class="app-link" href="${escapeHtml(app.github)}" target="_blank" rel="noopener noreferrer">GitHub</a>` : ''
-    ].join('');
-
-    return `
-    <article class="app-card card" data-index="${idx}" tabindex="0" role="button" aria-label="Open ${escapeHtml(app.name)} details">
-      <div class="app-visual">
-        <div class="app-halo" aria-hidden="true"></div>
-        <div class="phone-frame">
-          <div class="phone-notch" aria-hidden="true"></div>
-          <div class="phone-screen${app.fit === 'contain' ? ' contain' : ''}">
-            ${cover ? `<img src="${escapeHtml(cover)}" alt="Preview of ${escapeHtml(app.name)}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">` : ''}
-            <span class="phone-initials"${cover ? ' style="display:none"' : ''}>${escapeHtml(initials(app.name))}</span>
-          </div>
-        </div>
-        <span class="app-platform mono">${escapeHtml(app.platform || 'Flutter')}</span>
-      </div>
-      <div class="app-body">
-        <p class="project-type">${escapeHtml(app.tagline || 'Mobile App')}</p>
-        <h3 class="project-name">${escapeHtml(app.name)}</h3>
-        <p class="project-desc">${escapeHtml(app.description)}</p>
-        <div class="tags">
-          ${stack.map(s => `<span class="tag">${escapeHtml(s)}</span>`).join('')}
-        </div>
-        ${links ? `<div class="app-links">${links}</div>` : ''}
-      </div>
-    </article>`;
-  }).join('');
-
-  appsGrid.querySelectorAll('.app-card').forEach(card => {
-    card.addEventListener('click', (e) => {
-      if (e.target.closest('a')) return;
-      openProject(Number(card.dataset.index));
-    });
-    card.addEventListener('keydown', (e) => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openProject(Number(card.dataset.index)); }
-    });
   });
 }
 
@@ -569,7 +501,7 @@ function openProject(index) {
     previewNote.textContent = 'Preview of the shipped Flutter app.';
     setSlide(1);
   } else {
-    previewNote.textContent = "Some sites block embedding — use the open button if the live preview doesn't load.";
+    previewNote.textContent = "Some sites block embedding � use the open button if the live preview doesn't load.";
     // iframe (live preview) - t.me blocks embeds, handle gracefully
     iframeLoader.classList.remove('hidden');
     if (p.url.includes('t.me/')) {
@@ -672,7 +604,6 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // ---------- INIT ----------
 renderProjects();
-renderMobileApps();
 
 
 // ---------- GRAFFITI BACKGROUND ----------
