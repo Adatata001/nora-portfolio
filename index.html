@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Okorodudu Adanioritsewo Nora — AI-assisted software engineer building modern web and mobile products with AI agents and solid engineering.">
+  <meta name="description" content="Portfolio of Okorodudu Adanioritsewo Nora — software engineer building modern web and mobile products with solid engineering and AI agents.">
   <meta name="theme-color" content="#0a080d">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <title>Nora Okorodudu | AI-Assisted Software Engineer</title>
+  <title>Nora Okorodudu | Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -31,6 +31,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#mobile">Mobile</a>
         <a href="#experience">Experience</a>
         <a href="#contact" class="nav-cta">Let's talk</a>
       </nav>
@@ -42,7 +43,7 @@
     <section class="hero section" id="home">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">AI-assisted software engineer</span></p>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">software engineer</span></p>
           <h1>Building smart products,<br><span class="text-gradient">faster with AI.</span></h1>
           <p class="hero-lead">
             I'm <strong>Okorodudu Adanioritsewo Nora</strong> — a software engineer who blends solid engineering
@@ -58,10 +59,10 @@
           <div class="hero-stats">
             <div class="stat">
               <span class="stat-num">3+</span>
-              <span class="stat-label">Years building with AI</span>
+              <span class="stat-label">Years building products</span>
             </div>
             <div class="stat">
-              <span class="stat-num">19+</span>
+              <span class="stat-num">25+</span>
               <span class="stat-label">Projects shipped</span>
             </div>
             <div class="stat">
@@ -86,7 +87,7 @@
               </div>
             </div>
             <div class="portrait-meta">
-              <div class="meta-chip"><span class="meta-k">role</span><span class="meta-v">AI-Assisted Software Engineer</span></div>
+              <div class="meta-chip"><span class="meta-k">role</span><span class="meta-v">Software Engineer</span></div>
               <div class="meta-chip"><span class="meta-k">focus</span><span class="meta-v">Web &bull; Mobile &bull; AI Products</span></div>
             </div>
           </div>
@@ -112,19 +113,19 @@
             <p>
               I'm a Computer Science graduate from the <strong>University of Benin</strong> (B.Sc., 2021 – 2025) with a passion
               for turning ideas into polished, working products. Over the past <strong>3+ years</strong> as a freelance software engineer,
-              I've embraced an AI-assisted workflow — using modern AI agents as force multipliers to move from concept to shipped product
+              I've embraced a modern, AI-powered workflow — using agents and assistants as force multipliers to move from concept to shipped product
               with speed and precision.
             </p>
             <p>
               My approach combines solid software engineering fundamentals with the power of AI tools like ChatGPT, GitHub Copilot,
-              Cursor, Lovable, and more. This lets me prototype rapidly, iterate thoughtfully, and deliver high-quality solutions across web and mobile.
+              Codex, Cursor, Lovable, and more. This lets me prototype rapidly, iterate thoughtfully, and deliver high-quality solutions across web and mobile.
             </p>
             <p>
               I'm curious, adaptable, and big on clear communication — comfortable owning a project end-to-end or collaborating within a team.
               I'm open to freelance, contract, and remote opportunities where I can build meaningful products.
             </p>
             <div class="about-highlights">
-              <div class="highlight"><span class="hl-icon">&#9670;</span><div><strong>AI-native workflow</strong><span>Leveraging AI agents to build smarter and faster</span></div></div>
+              <div class="highlight"><span class="hl-icon">&#9670;</span><div><strong>Modern workflow</strong><span>Leveraging AI agents and solid engineering</span></div></div>
               <div class="highlight"><span class="hl-icon">&#9670;</span><div><strong>Product-minded</strong><span>Focused on real user value, not just code</span></div></div>
               <div class="highlight"><span class="hl-icon">&#9670;</span><div><strong>End-to-end delivery</strong><span>From idea and UI to deployment and iteration</span></div></div>
             </div>
@@ -217,6 +218,7 @@
             <div class="tags">
               <span class="tag tag-ai">ChatGPT</span>
               <span class="tag tag-ai">GitHub Copilot</span>
+              <span class="tag tag-ai">Codex</span>
               <span class="tag tag-ai">Cursor</span>
               <span class="tag tag-ai">Claude</span>
               <span class="tag tag-ai">OpenCode</span>
@@ -252,10 +254,11 @@
           <div>
             <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">03 / projects</span></p>
             <h2>Things I've <span class="text-gradient">built.</span></h2>
-            <p class="section-lead">A selection of products I've designed and shipped using AI-assisted workflows. Click a project to see details and a live preview.</p>
+            <p class="section-lead">A selection of products I've designed and shipped end-to-end. Click a project to see details and a live preview.</p>
           </div>
           <div class="filter-group" aria-label="Project filters">
             <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="mobile">Mobile App</button>
             <button class="filter-btn" data-filter="web">Web App</button>
             <button class="filter-btn" data-filter="landing">Landing Page</button>
             <button class="filter-btn" data-filter="chatbot">Chatbot</button>
@@ -304,7 +307,8 @@
                 </div>
               </div>
             </div>
-            <div class="preview-controls">
+            <div class="shot-strip" id="shotStrip" aria-label="App screenshots"></div>
+            <div class="preview-controls" id="previewControls">
               <button class="pctrl" id="prevSlide" aria-label="Previous slide">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M15 19l-7-7 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
               </button>
@@ -334,7 +338,7 @@
             </div>
             <div class="modal-actions">
               <a class="btn btn-primary" id="modalVisit" href="#" target="_blank" rel="noopener noreferrer">
-                Visit live site
+                <span id="modalVisitText">Visit live site</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 5h5v5M19 5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
               </a>
             </div>
@@ -342,11 +346,28 @@
         </div>
       </div>
     </div>
+    <!-- MOBILE APPS -->
+    <section class="section section-mobile" id="mobile">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">04 / mobile apps</span></p>
+            <h2>Apps I've <span class="text-gradient">shipped.</span></h2>
+            <p class="section-lead">Mobile applications built with Flutter, Dart, and Codex — designed, developed, and shipped for real users. Tap an app to see previews and details.</p>
+          </div>
+          <div class="mobile-badge mono"><span class="status-dot"></span> Flutter &middot; Dart &middot; Codex</div>
+        </div>
+        <div class="apps-grid" id="appsGrid">
+          <!-- Mobile app cards injected by JS -->
+        </div>
+      </div>
+    </section>
+
     <!-- EXPERIENCE / EDUCATION -->
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">04 / journey</span></p>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">05 / journey</span></p>
           <h2>Experience &amp; <span class="text-gradient">education.</span></h2>
         </div>
         <div class="journey-grid">
@@ -356,11 +377,11 @@
               <div class="timeline-item card">
                 <div class="timeline-dot"></div>
                 <span class="timeline-date mono">2023 — Present</span>
-                <h4>Freelance AI-Assisted Software Engineer</h4>
+                <h4>Freelance Software Engineer</h4>
                 <p class="timeline-place">Self-employed</p>
                 <ul class="timeline-list">
-                  <li>Built and shipped 18+ web and mobile products for clients and personal ventures across e-commerce, health, fintech, edtech, and lifestyle.</li>
-                  <li>Leveraged AI agents (ChatGPT, GitHub Copilot, Cursor, Lovable, Bolt, v0, and more) to accelerate development, prototyping, and problem-solving.</li>
+                  <li>Built and shipped 25+ web and mobile products for clients and personal ventures across e-commerce, health, fintech, edtech, and lifestyle.</li>
+                  <li>Leveraged AI agents and assistants (ChatGPT, GitHub Copilot, Codex, Cursor, Lovable, Bolt, v0, and more) to accelerate development, prototyping, and problem-solving.</li>
                   <li>Handled end-to-end delivery: requirements, UI/UX, development, integrations, deployment, and iteration.</li>
                   <li>Worked with modern stacks including React, TypeScript, Flutter, Firebase, Supabase, and REST APIs.</li>
                 </ul>
@@ -401,7 +422,7 @@
     <section class="section" id="contact">
       <div class="container">
         <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">05 / contact</span></p>
+          <p class="eyebrow"><span class="eyebrow-line"></span><span class="mono">06 / contact</span></p>
           <h2>Let's build something <span class="text-gradient">great.</span></h2>
           <p class="section-lead">Have a project in mind, a role to fill, or just want to say hi? My inbox is open.</p>
         </div>
@@ -452,7 +473,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-brand"><span class="brand-mark">&lt;N /&gt;</span> <span>Nora Okorodudu</span></p>
-      <p class="footer-copy mono">&copy; <span id="year"></span> &middot; Built with care + AI</p>
+      <p class="footer-copy mono">&copy; <span id="year"></span> &middot; Built with care</p>
       <div class="footer-links">
         <a href="https://github.com/Adatata001" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
         <a href="mailto:noraokorodudu@gmail.com" aria-label="Email">Email</a>
